@@ -10,7 +10,7 @@ The original source code was obtained from the manufacturer's official distribut
 
 The original download link is no longer available.
 
-Precompiled Debian (.deb) and RPM (.rpm) packages from the original release are available in the [Releases](./releases) section.
+Precompiled Debian (.deb) and RPM (.rpm) packages from the original release are available in the [Releases](https://github.com/xan105/Canon-E400-Linux-Driver/releases) section.
 
 # License
 
