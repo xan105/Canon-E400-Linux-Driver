@@ -1,0 +1,42 @@
+
+How to build rpm:
+=================
+    * When you build one printer driver package.
+    --------------------------------------------
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --define="MODEL [Printer Model Name]" --define="MODEL_NUM [Printer Model ID]" --with build_common_package	
+
+
+    * When you build plural printer driver packages.
+    ------------------------------------------------
+	step 1)
+    $ rpmbuild -tc cnijfilter-source-X.XX-Y.tar.gz --with prepare_fastbuild
+	step 2)
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --with fastbuild --define="MODEL [Printer Model Name]" --define="MODEL_NUM [Printer Model ID]" --with build_common_package	
+	step 3) and after step 3)
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --with fastbuild --define="MODEL [Printer Model Name]" --define="MODEL_NUM [Printer Model ID]"
+
+    You can set the following [Printer Model Name]/[Printer Model ID].
+        [Printer Model Name]        [Printer Model ID]
+    ------------------------------------------------------------------
+        ix6700                      431
+        ix6800                      432
+        ip2800                      433
+        mx470                       434
+        mx530                       435
+        ip8700                      436
+        e560                        437
+        e400                        438
+
+
+Example:
+========
+    * Example for build iX6700 package:
+	----------------------------------
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --define="MODEL ix6700" --define="MODEL_NUM 431" --with build_common_package	
+
+    * Example for build iX6700/iX6800/iP2800 packages:
+	-----------------------------------------------
+    $ rpmbuild -tc cnijfilter-source-X.XX-Y.tar.gz --with prepare_fastbuild
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --with fastbuild --define="MODEL ix6700" --define="MODEL_NUM 431" --with build_common_package	
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --with fastbuild --define="MODEL ix6800" --define="MODEL_NUM 432"	
+    $ rpmbuild -tb cnijfilter-source-X.XX-Y.tar.gz --with fastbuild --define="MODEL ip2800" --define="MODEL_NUM 433"	

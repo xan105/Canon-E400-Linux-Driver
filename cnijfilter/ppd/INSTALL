@@ -1,0 +1,13 @@
+To install ppd file:
+    ./autogen.sh --prefix=/usr --program-suffix=<Printer Model Name>
+	make install
+
+You can set the following <Printer Model Name>.
+mg7100
+mg6500
+mg6400
+mg5500
+mg3500
+mg2400
+mg2500
+p200

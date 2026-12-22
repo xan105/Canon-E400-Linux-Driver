@@ -1,0 +1,69 @@
+Source: cnijfilter-common
+Section: graphics
+Priority: optional
+Maintainer: Canon Inc. <sup-debian@list.canon.co.jp>
+Build-Depends: debhelper (>= 4.0.0), libcupsys2-dev, libxml2-dev
+Standards-Version: 3.7.2
+
+Package: cnijfilter-common
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-ix6700series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-ix6800series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-ip2800series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-mx470series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-mx530series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-ip8700series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-e560series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
+
+Package: cnijfilter-e400series
+Architecture: amd64 i386
+Depends: ${shlibs:Depends}, ${misc:Depends}, cnijfilter-common (>= 4.10)
+Description: IJ Printer Driver for Linux.
+ This IJ Printer Driver provides printing functions for Canon Inkjet
+ printers operating under the CUPS (Common UNIX Printing System) environment.
